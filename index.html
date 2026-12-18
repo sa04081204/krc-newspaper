@@ -1,6 +1,231 @@
 <!-- KRC_RACEDAY47_GENERATED -->
 <!-- KRC_GITHUB_HTML_V1 -->
-<!doctype html><html lang="ja"><head><meta name="viewport" content="width=device-width,initial-scale=1"><meta charset="utf-8"><title>KRC 85 研究新聞</title><style>body{font:15px system-ui,sans-serif;margin:24px auto;max-width:1100px;padding:0 14px;color:#172522;background:#f6f8f6}header{background:#173a31;color:white;padding:22px;border-radius:9px}h1,h2,h3,p{margin:8px 0}table{width:100%;border-collapse:collapse;background:white;font-variant-numeric:tabular-nums}td,th{padding:8px 5px;border-bottom:1px solid #d7e0db;text-align:right;white-space:nowrap}td:nth-child(2),th:nth-child(2){text-align:left}.number{display:inline-block;min-width:24px;text-align:center;border:1px solid #aaa;border-radius:4px;padding:3px}.scroll{overflow:auto}article{background:white;border:1px solid #d7e0db;padding:12px;border-radius:6px;break-inside:avoid}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px}small{font-weight:normal;color:#667}.note{background:white;padding:12px;border-left:4px solid #a58a49}@media print{body{background:white;margin:0;font-size:11px}header{color:black;background:white;border:1px solid #444}td,th{padding:4px}.cards{grid-template-columns:1fr 1fr}}.positive{color:#175d43}.negative{color:#95402e}nav ul{display:flex;gap:12px;flex-wrap:wrap;list-style:none;padding:0}.race{margin:32px 0;border-top:2px solid #b5c8bd;padding-top:16px}@media print{nav{display:none}.race{break-before:page}.race:first-of-type{break-before:auto}}body{box-sizing:border-box}section.race{min-width:0;scroll-margin-top:12px}.scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}nav ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}nav li{min-width:0}nav a,.race-back{display:block;text-align:center;padding:9px 5px;border:1px solid #d7e0db;border-radius:6px;background:#fff;color:#173a31;font-weight:600;text-decoration:none}.race-back{margin-top:14px;max-width:150px}summary{cursor:pointer}article,.cards{min-width:0} @media(max-width:560px){body{margin:12px auto;padding:0 10px;font-size:14px}header{padding:14px}h1{font-size:21px}h2{font-size:18px}h3{font-size:16px}.cards{grid-template-columns:minmax(0,1fr)}nav ul{grid-template-columns:repeat(4,minmax(0,1fr))}td,th{padding:7px 5px}}/* KRC_MOBILE_LAYOUT_V2 */
+<!doctype html><html lang="ja"><head><meta name="viewport" content="width=device-width,initial-scale=1"><meta charset="utf-8">
+<style id="krc-tab-layout-v3">
+body.krc-v3{margin:0 auto;padding:0 8px 20px;background:#f4f7f5}
+.krc-v3 [hidden]{display:none!important}
+.krc-top{position:sticky;top:0;z-index:100;background:#f4f7f5;padding:7px 0;box-shadow:0 3px 8px #173a3120}
+.krc-brand{background:#173a31;color:white;padding:9px 12px;border-radius:7px;font-weight:bold;font-size:18px}
+.krc-v3 #race-menu ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:6px 0}
+.krc-v3 #race-menu a{padding:5px 1px;font-size:13px}
+.krc-v3 #race-menu a[aria-current=true]{background:#236044;color:white}
+.krc-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.krc-tabs button{background:white;border:1px solid #cddbd1;border-radius:6px;color:#173a31;font:inherit;font-weight:bold;padding:10px 1px}
+.krc-tabs button.active{background:#173a31;color:white}
+.krc-tabs button:disabled{opacity:.4}
+.krc-v3 .race{margin:12px 0;padding:0;border:0}
+.krc-v3 .race>header{background:#e1ede4;color:#173a31;padding:10px;border:1px solid #c5d7ca}
+.krc-v3 .race>header h1{display:none}
+.krc-v3 .race>header p:first-of-type{font-size:16px;font-weight:bold}
+.krc-v3 .race-back{display:none}
+.krc-fold{background:white;border:1px solid #d7e0db;border-radius:7px;margin:9px 0;padding:10px}
+.krc-fold summary{font-weight:bold;color:#173a31}
+.krc-panel{margin:12px 0;min-width:0}
+.krc-short{background:white;border:1px solid #d7e0db;border-radius:7px;padding:10px;margin:9px 0}
+.krc-top5{table-layout:fixed;width:100%}
+.krc-top5 th,.krc-top5 td{padding:8px 2px;text-align:center;white-space:normal;overflow-wrap:anywhere;font-size:12px}
+.krc-top5 td:nth-child(2){font-size:13px;font-weight:bold;text-align:left}
+.krc-top5 th:first-child{width:28px}
+.krc-top5 th:nth-child(3){width:30px}
+.krc-top5 th:nth-child(n+4){width:43px}
+.krc-top5 th{background:#e1ede4}
+.krc-select{width:100%;font:inherit;padding:10px;border-radius:6px;border:1px solid #c5d7ca;background:white;margin:8px 0}
+.krc-horse-hidden{display:none!important}
+.krc-mini{font-size:12px;color:#53695b}
+@media print{
+.krc-top,.krc-overview,.krc-select{display:none!important}
+.krc-v3 .race[hidden],.krc-v3 .krc-panel[hidden],.krc-horse-hidden{display:block!important}
+}
+</style>
+<script id="krc-tab-layout-v3-script">
+document.addEventListener("DOMContentLoaded",()=>{
+const races=[...document.querySelectorAll("section.race")];
+const nav=document.getElementById("race-menu");
+if(!nav||!races.length)return;
+
+const create=(tag,cls,text)=>{
+ const x=document.createElement(tag);
+ if(cls)x.className=cls;
+ if(text!==undefined)x.textContent=text;
+ return x;
+};
+const names=["総合","全頭","診断","展開","詳細"];
+const intro=[];
+for(let n=document.body.firstElementChild;n&&n!==nav;n=n.nextElementSibling)intro.push(n);
+const top=create("div","krc-top");
+top.append(create("div","krc-brand","KRC 競馬新聞"));
+nav.before(top);
+top.append(nav);
+const tabs=create("div","krc-tabs");
+top.append(tabs);
+const buttons=names.map((name,i)=>{
+ const b=create("button","",name);
+ b.type="button";
+ b.dataset.index=i;
+ tabs.append(b);
+ return b;
+});
+const info=create("details","krc-fold");
+info.append(create("summary","","研究条件・注意事項"));
+intro.forEach(n=>info.append(n));
+top.after(info);
+
+const records=new Map();
+const horseNo=a=>{
+ const h=a.querySelector("h3");
+ return h?.textContent.trim().match(/^(\d+)/)?.[1];
+};
+
+for(const race of races){
+ const table=race.querySelector(".krc-primary");
+ if(!table){
+  records.set(race.id,{race,excluded:true});
+  continue;
+ }
+ const original=[...race.children];
+ const rows=[...table.tBodies[0].rows];
+ const ranked=rows.slice().sort((a,b)=>
+  parseInt(a.cells[2].textContent)-parseInt(b.cells[2].textContent)
+ );
+ const data=rows.map(r=>({
+  no:r.cells[0].textContent.trim(),
+  name:r.cells[1].textContent.trim()
+ }));
+ const panels=names.map(()=>{
+  const p=create("div","krc-panel");
+  race.append(p);
+  return p;
+ });
+ panels[0].classList.add("krc-overview");
+ panels[0].append(create("h2","","AI評価 上位5頭"));
+
+ const overview=table.cloneNode(true);
+ overview.className="krc-top5";
+ overview.tBodies[0].replaceChildren(...ranked.slice(0,5).map(r=>r.cloneNode(true)));
+ [...overview.rows].forEach(r=>{
+  [...r.cells].slice(6).forEach(c=>c.remove());
+ });
+ panels[0].append(overview);
+ panels[0].append(create("p","krc-mini","研究試算・未校正・収益性未確認"));
+
+ const compare=race.querySelector("details table");
+ if(compare?.tBodies.length){
+  const rr=[...compare.tBodies[0].rows];
+  const a=rr.find(r=>r.cells[2]?.textContent.trim()==="1");
+  const b=rr.find(r=>r.cells[3]?.textContent.trim()==="1");
+  if(a&&b)panels[0].append(create("p","krc-mini",
+   "モデル首位：47項目 "+a.cells[0].textContent+"番 ／ 85項目 "+b.cells[0].textContent+"番"
+  ));
+ }
+
+ const reason=new Map();
+ race.querySelectorAll("article").forEach(a=>{
+  const p=[...a.querySelectorAll("p")]
+   .map(x=>x.textContent)
+   .filter(x=>/^相対的なプラス：|^相対的なマイナス：/.test(x));
+  if(horseNo(a)&&p.length)reason.set(horseNo(a),p);
+ });
+ const short=create("div","krc-short");
+ short.append(create("h3","","評価根拠"));
+ const sel=create("select","krc-select");
+ ranked.slice(0,5).forEach(r=>{
+  const o=create("option","",r.cells[0].textContent+" "+r.cells[1].textContent);
+  o.value=r.cells[0].textContent.trim();
+  sel.append(o);
+ });
+ short.append(sel);
+ const brief=create("div");
+ short.append(brief);
+ function showReason(){
+  brief.replaceChildren();
+  (reason.get(sel.value)||["根拠は診断・詳細タブをご確認ください。"]).forEach(t=>
+   brief.append(create("p",t.startsWith("相対的なプラス")?"positive":"negative",t))
+  );
+ }
+ sel.addEventListener("change",showReason);
+ showReason();
+ panels[0].append(short);
+
+ let group=null;
+ for(const node of original){
+  if(node.tagName==="HEADER"||node.classList.contains("race-back"))continue;
+  if(node.tagName==="H2"){
+   const title=node.textContent.trim();
+   const index=title==="全頭一覧"?1:
+    /全頭個別診断|能力材料・今回条件/.test(title)?2:
+    /位置取り別の実績|位置取り・条件変更/.test(title)?3:4;
+
+   group=create(index===4?"details":"div",index===4?"krc-fold":"");
+   if(index===4)group.append(create("summary","",title));
+   group.append(node);
+   panels[index].append(group);
+  }else if(node.tagName==="DETAILS"){
+   node.open=false;
+   panels[4].append(node);
+   group=null;
+  }else{
+   if(!group){
+    group=create("details","krc-fold");
+    group.append(create("summary","","研究上の注意"));
+    panels[4].append(group);
+   }
+   group.append(node);
+  }
+ }
+
+ [2,3].forEach(i=>{
+  const cards=[...panels[i].querySelectorAll("article")].filter(horseNo);
+  if(!cards.length)return;
+  const select=create("select","krc-select");
+  select.setAttribute("aria-label","馬を選択");
+  data.forEach(h=>{
+   const opt=create("option","",h.no+" "+h.name);
+   opt.value=h.no;
+   select.append(opt);
+  });
+  select.value=ranked[0].cells[0].textContent.trim();
+  panels[i].prepend(select);
+  const filter=()=>cards.forEach(a=>
+   a.classList.toggle("krc-horse-hidden",horseNo(a)!==select.value)
+  );
+  select.addEventListener("change",filter);
+  filter();
+ });
+
+ records.set(race.id,{race,panels,excluded:false});
+}
+
+let current=races[0].id;
+function show(id,index,scroll=true){
+ const record=records.get(id);
+ if(!record)return;
+ current=id;
+ if(record.excluded)index=0;
+ races.forEach(r=>r.hidden=r.id!==id);
+ record.panels?.forEach((p,i)=>p.hidden=i!==index);
+ buttons.forEach((b,i)=>{
+  b.classList.toggle("active",i===index);
+  b.disabled=record.excluded&&i!==0;
+  b.setAttribute("aria-pressed",String(i===index));
+ });
+ nav.querySelectorAll("a").forEach(a=>
+  a.setAttribute("aria-current",String(a.getAttribute("href")==="#"+id))
+ );
+ if(scroll)window.scrollTo(0,0);
+}
+
+nav.querySelectorAll('a[href^="#race-"]').forEach(a=>
+ a.addEventListener("click",e=>{
+  e.preventDefault();
+  show(a.getAttribute("href").slice(1),0);
+ })
+);
+buttons.forEach((b,i)=>b.addEventListener("click",()=>show(current,i)));
+document.body.classList.add("krc-v3");
+show(records.has(location.hash.slice(1))?location.hash.slice(1):current,0,false);
+});
+</script>
+<title>KRC 85 研究新聞</title><style>body{font:15px system-ui,sans-serif;margin:24px auto;max-width:1100px;padding:0 14px;color:#172522;background:#f6f8f6}header{background:#173a31;color:white;padding:22px;border-radius:9px}h1,h2,h3,p{margin:8px 0}table{width:100%;border-collapse:collapse;background:white;font-variant-numeric:tabular-nums}td,th{padding:8px 5px;border-bottom:1px solid #d7e0db;text-align:right;white-space:nowrap}td:nth-child(2),th:nth-child(2){text-align:left}.number{display:inline-block;min-width:24px;text-align:center;border:1px solid #aaa;border-radius:4px;padding:3px}.scroll{overflow:auto}article{background:white;border:1px solid #d7e0db;padding:12px;border-radius:6px;break-inside:avoid}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px}small{font-weight:normal;color:#667}.note{background:white;padding:12px;border-left:4px solid #a58a49}@media print{body{background:white;margin:0;font-size:11px}header{color:black;background:white;border:1px solid #444}td,th{padding:4px}.cards{grid-template-columns:1fr 1fr}}.positive{color:#175d43}.negative{color:#95402e}nav ul{display:flex;gap:12px;flex-wrap:wrap;list-style:none;padding:0}.race{margin:32px 0;border-top:2px solid #b5c8bd;padding-top:16px}@media print{nav{display:none}.race{break-before:page}.race:first-of-type{break-before:auto}}body{box-sizing:border-box}section.race{min-width:0;scroll-margin-top:12px}.scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}nav ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}nav li{min-width:0}nav a,.race-back{display:block;text-align:center;padding:9px 5px;border:1px solid #d7e0db;border-radius:6px;background:#fff;color:#173a31;font-weight:600;text-decoration:none}.race-back{margin-top:14px;max-width:150px}summary{cursor:pointer}article,.cards{min-width:0} @media(max-width:560px){body{margin:12px auto;padding:0 10px;font-size:14px}header{padding:14px}h1{font-size:21px}h2{font-size:18px}h3{font-size:16px}.cards{grid-template-columns:minmax(0,1fr)}nav ul{grid-template-columns:repeat(4,minmax(0,1fr))}td,th{padding:7px 5px}}/* KRC_MOBILE_LAYOUT_V2 */
 .krc-primary th{background:#e6eee8;color:#173a31}
 .krc-primary tbody tr:nth-child(even){background:#f6f8f6}
 .krc-primary td:nth-child(3){font-weight:700;color:#173a31}
